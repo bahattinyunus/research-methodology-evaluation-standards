@@ -1,8 +1,5 @@
 # 🔬 Bilimsel Araştırma Metodolojisi ve Sistem Değerlendirme Standartları
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Bilim, kesinlik arayışı değil, yanılma payımızı sistematik olarak azaltma çabasıdır. Bir sistemin başarısını kanıtlamanın yolu, onun sadece en iyi koşullarda çalıştığını göstermekten ziyade, değişken ve zorlu koşullar altındaki davranışlarını şeffafça ölçebilmektir. Doğru soruları sormayan bir araştırma, ne kadar fazla veri kullanırsa kullansın, gerçeği aydınlatamaz."*
 
 Bu depo; yapay zeka, veri bilimi, yazılım mühendisliği ve bilgisayar bilimleri başta olmak üzere, deneysel sistemler geliştiren araştırmacılar için **deney tasarımı, performans ölçümü, mantıksal çıkarım ve kanıt sunma** süreçlerinin temel standartlarını derleyen açık kaynaklı bir rehberdir.
